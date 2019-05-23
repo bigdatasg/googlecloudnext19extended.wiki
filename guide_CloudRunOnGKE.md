@@ -1,6 +1,6 @@
 ## Google CloudRun on GKE - Concise workshop guide
 #### Created: 19 May 2019
-#### Added: 20 May 2019
+#### Updated: 23 May 2019
   ———————————————————————
 ### Steps (To be performed on Google Cloud Platform)
 #### 1. Create a GKE Cluster with CloudRun Enabled
