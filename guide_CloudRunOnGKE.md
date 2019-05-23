@@ -20,7 +20,7 @@
 **Deploy your container to the cluster you just created**
 Steps:
 1. Navigation menu > CloudRun > Create Service
-2. Settings:
+2. Settings to apply here:
   - **Sample Container Image:** *`gcr.io/cloudrun/hello`*
   - **Service Name:** *`hello-run-gke`*
   - **Location (dropdown):** *`select the cluster you created`*
